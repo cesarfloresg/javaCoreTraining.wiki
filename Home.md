@@ -1,4 +1,4 @@
 Welcome to the javaCoreTraining wiki!
 
-Agenda
-References
+* Agenda
+* References
