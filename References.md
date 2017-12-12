@@ -11,6 +11,7 @@
 * [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html)  
 * [Map Interface](https://docs.oracle.com/javase/tutorial/collections/interfaces/map.html)  
 * [Collections Tutorial](https://www.javatpoint.com/collections-in-java)  
+* [Generics Tutorial](https://www.javatpoint.com/generics-in-java)
 ***
 ### References
 * [autoboxing/unboxing](https://docs.oracle.com/javase/tutorial/java/data/autoboxing.html)
